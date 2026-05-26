@@ -1,0 +1,14 @@
+name: Disable Workflow
+
+on: 
+   push:
+      branches: [main]
+
+jobs:
+    disable:
+      runs-on: ubuntu-latest
+
+      steps:
+         - name: Disable workflow
+           run: echo"Disable workflow sucessfully"
+
